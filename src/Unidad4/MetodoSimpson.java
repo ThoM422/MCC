@@ -5,7 +5,7 @@ import java.util.Scanner;
  * @author hp_ok
  */
 public class MetodoSimpson {
-    public class Simpson {
+   
      public static double calcularTamañoRectangulo(double x, double y, int z){
         //este método se encarga de calcular los valores de "h" y "k".
         double p;
@@ -80,5 +80,4 @@ public class MetodoSimpson {
         aprox=(k/3)*sumaT;
         System.out.println("La aproximación de la integral doble por Simpson 1/3 es: "+aprox+" unidades cúbicas.");
     }
-    }
-}
+   }
