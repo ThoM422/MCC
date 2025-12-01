@@ -2,7 +2,7 @@ package Unidad4;
 import java.util.Scanner;
 /**
  *
- * @author hp_ok
+ * @author Thomas
  */
 public class MetodoSimpson {
    
